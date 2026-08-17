@@ -1,4 +1,5 @@
 🌟 Glow Sales — AI-Powered Beauty Commerce Intelligence
+#Live#  :-   https://trend-triumphs.lovable.app/
 
 An end-to-end sales analytics and machine learning dashboard for a beauty e-commerce platform (inspired by Nykaa / Purplle).
 This project demonstrates a complete ML workflow: data engineering → model training → evaluation → production-ready frontend.
